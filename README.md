@@ -14,7 +14,7 @@ I'm currently drawn to the intersection of healthcare and technology, particular
 
 ## Featured Projects⚙️
 
-## [Anchora — AI Investment Analyst](https://github.com/hasiniduggirala/Anchora)
+### [Anchora — AI Investment Analyst](https://github.com/hasiniduggirala/Anchora)
 
 An AI-powered commercial real estate investment analysis platform developed during a 36-hour hackathon, designed to help investors explore financial information, evaluate risks, and understand investment recommendations.
 
