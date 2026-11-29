@@ -22,7 +22,7 @@ An AI-powered commercial real estate investment analysis platform developed duri
 ### [Fairys-Oven](https://github.com/hasiniduggirala/Fairys-Oven)
 
 
-An interactive bakery simulation game developed using Python, Turtle, and object-oriented programming (OOP), combining custom graphics, game mechanics, and user interaction to simulate the experience of running a bakery.
+An interactive bakery simulator developed using Python and Turtle Graphics with object-oriented programming (OOP). It combines custom graphics with interactive game mechanics to recreate the experience of running a bakery.
 
 ## Technical Skills
 
