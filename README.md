@@ -14,11 +14,12 @@ I'm currently drawn to the intersection of healthcare and technology, particular
 
 ## Featured Projects⚙️
 
-### [Personal Portfolio Website]([(https://github.com/hasiniduggirala/Personal-Website)])
+### [Personal Portfolio Website](https://github.com/hasiniduggirala/Personal-Website)
+
 
 A responsive personal website designed and developed to showcase my projects, technical experiences, and interests, with a focus on visual design, intuitive navigation, and personalization.
 
-### [Bakery Simulator]([https://github.com/hasiniduggirala/Python-Project---Bakery-Simulator])
+### [Bakery Simulator](https://github.com/hasiniduggirala/Python-Project---Bakery-Simulator)
 
 
 An interactive bakery simulation game developed using Python, Turtle, and object-oriented programming (OOP), combining custom graphics, game mechanics, and user interaction to simulate the experience of running a bakery.
