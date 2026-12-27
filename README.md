@@ -14,15 +14,14 @@ I'm currently drawn to the intersection of healthcare and technology, particular
 
 ## Featured Projects⚙️
 
+### [Opportunistic Detection of Type 2 Diabetes](https://github.com/hasiniduggirala/Opportunistic_Detection_of_Type_II_Diabetes)
+
+A collaborative AI healthcare research project with AI.Health4All at UI Health through Chicago Tech Circle (CTC). Explored deep learning and multimodal approaches for detecting Type 2 diabetes using frontal chest X-rays and clinical data. My contributions included data preprocessing, DenseNet-121 feature extraction, classifier comparison, hyperparameter tuning and model evaluation.
+
 ### [Anchora — AI Investment Analyst](https://github.com/hasiniduggirala/Anchora)
 
 An AI-powered commercial real estate investment analysis platform developed during a 36-hour hackathon, designed to help investors explore financial information, evaluate risks, and understand investment recommendations.
 
-
-### [Fairys-Oven](https://github.com/hasiniduggirala/Fairys-Oven)
-
-
-An interactive bakery simulator developed using Python and Turtle Graphics with object-oriented programming (OOP). It combines custom graphics with interactive game mechanics to recreate the experience of running a bakery.
 
 ## Technical Skills
 
